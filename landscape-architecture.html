@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landscape Planning | NIDDO</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.19/bundled/lenis.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Jost:wght@300;400;600&family=Plus+Jakarta+Sans:wght@300;400;600;700;800&display=swap"
+        rel="stylesheet">
+    <style>
+        .service-hero-niddo {
+            background: #ffffff;
+            padding: 10px 20px 20px;
+        }
+
+        .service-hero-box {
+            position: relative;
+            min-height: 520px;
+            border-radius: 32px;
+            overflow: hidden;
+            background: #f2f3ee;
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.05);
+            margin-top: 10px;
+            clip-path: polygon(0 0, 100% 0, 100% calc(100% - 70px), calc(100% - 100px) 100%, 0 100%);
+        }
+
+        .service-hero-bg {
+            position: absolute;
+            inset: 0;
+            background-image: url("https://images.unsplash.com/photo-1510672981848-a1c4f1cb5ccf?auto=format&fit=crop&w=1920&q=80");
+            background-size: cover;
+            background-position: center;
+        }
+
+        .service-hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(90deg, rgba(21, 21, 21, 0.72), rgba(21, 21, 21, 0.22)),
+                linear-gradient(to top, rgba(0, 0, 0, 0.35), transparent 55%);
+        }
+
+        .service-hero-frame {
+            position: absolute;
+            inset: 18px;
+            border: 1px solid rgba(255, 255, 255, 0.35);
+            border-radius: 24px;
+            z-index: 2;
+            pointer-events: none;
+        }
+
+        .service-hero-content {
+            position: relative;
+            z-index: 3;
+            min-height: 520px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 80px 70px;
+            color: #fff;
+        }
+
+        .service-hero-content h1 {
+            margin: 0 0 20px;
+            font-family: 'Syne', sans-serif;
+            font-size: clamp(3.5rem, 7vw, 7rem);
+            line-height: 1;
+            font-weight: 700;
+            letter-spacing: -0.05em;
+        }
+
+        .service-breadcrumb {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .service-breadcrumb a,
+        .service-breadcrumb p {
+            margin: 0;
+            font-family: 'Jost', sans-serif;
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+        }
+
+        .service-breadcrumb span {
+            width: 36px;
+            height: 1px;
+            background: #CDDB63;
+        }
+
+        .tilt-container {
+            perspective: 1000px;
+        }
+
+        .tilt-card {
+            transition: transform 0.1s ease-out;
+            transform-style: preserve-3d;
+        }
+
+        .reveal-up {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .section-beige {
+            background-color: #f2f3ee;
+        }
+    </style>
+</head>
+
+<body class="bg-white overflow-x-hidden">
+    <div class="noise"></div>
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+    <div id="header-placeholder"></div>
+
+    <main>
+        <section class="service-hero-niddo">
+            <div class="service-hero-box">
+                <div class="service-hero-bg"></div>
+                <div class="service-hero-overlay"></div>
+                <div class="service-hero-frame"></div>
+                <div class="service-hero-content">
+                    <h1>Landscape Planning</h1>
+                    <div class="service-breadcrumb">
+                        <a href="index.html">Home</a>
+                        <span></span>
+                        <p>Landscape Planning</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3D Feature Section -->
+        <section class="py-32 px-[5%] bg-white">
+            <div class="max-w-[1400px] mx-auto">
+                <div class="grid lg:grid-cols-3 gap-12">
+                    <div class="tilt-container group">
+                        <div class="tilt-card p-12 bg-[#f2f3ee] rounded-[40px] shadow-xl border border-black/5">
+                            <div class="text-primary text-5xl mb-8"><i class="fas fa-seedling"></i></div>
+                            <h3 class="text-2xl font-bold mb-6 text-black">Organic Flow</h3>
+                            <p class="text-charcoal/60 leading-relaxed">Pathways and greenery that guide movement
+                                naturally through the site.</p>
+                        </div>
+                    </div>
+                    <div class="tilt-container group lg:mt-24">
+                        <div class="tilt-card p-12 bg-[#f2f3ee] rounded-[40px] shadow-xl border border-black/5">
+                            <div class="text-primary text-5xl mb-8"><i class="fas fa-tint"></i></div>
+                            <h3 class="text-2xl font-bold mb-6 text-black">Water Narratives</h3>
+                            <p class="text-charcoal/60 leading-relaxed">Integrating monolithic pools that reflect
+                                architectural forms perfectly.</p>
+                        </div>
+                    </div>
+                    <div class="tilt-container group">
+                        <div class="tilt-card p-12 bg-[#f2f3ee] rounded-[40px] shadow-xl border border-black/5">
+                            <div class="text-primary text-5xl mb-8"><i class="fas fa-tree"></i></div>
+                            <h3 class="text-2xl font-bold mb-6 text-black">Native Integration</h3>
+                            <p class="text-charcoal/60 leading-relaxed">Selection of native flora that evolves with the
+                                seasons naturally.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Advanced 3D Image Showcase -->
+        <section class="py-40 px-[5%] section-beige overflow-hidden">
+            <div class="max-w-[1400px] mx-auto">
+                <div class="grid lg:grid-cols-2 gap-24 items-center">
+                    <div class="tilt-container">
+                        <div class="tilt-card rounded-[40px] overflow-hidden shadow-2xl">
+                            <img src="https://images.unsplash.com/photo-1510672981848-a1c4f1cb5ccf?auto=format&fit=crop&w=1000&q=80"
+                                class="w-full h-[700px] object-cover">
+                        </div>
+                    </div>
+                    <div class="space-y-12">
+                        <h2 class="text-[5vw] font-bold text-black leading-[1] tracking-tighter">NATURE <br> <span
+                                class="text-primary italic">DIALOGUE.</span></h2>
+                        <p class="text-xl text-charcoal/60 leading-relaxed">
+                            Landscape architecture is the bridge between the human experience and the earth. We design
+                            transitions that feel organic and cinematic.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA -->
+        <section class="relative py-20 px-[5%] bg-[#CDDB63] text-black text-center overflow-hidden">
+            <div class="relative z-10">
+                <h2 class="text-[5vw] font-bold tracking-tighter mb-8 uppercase">HARMONIZE YOUR <span
+                        class="italic">SITE.</span></h2>
+                <div>
+                    <a href="contact.html"
+                        class="inline-block px-12 py-5 bg-black text-white font-bold uppercase tracking-widest rounded-full hover:scale-105 transition-all duration-500">Connect
+                        with Us</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="footer-placeholder"></div>
+    <script src="script.js"></script>
+    <script>
+        gsap.registerPlugin(ScrollTrigger);
+        document.querySelectorAll('.tilt-container').forEach(container => {
+            const card = container.querySelector('.tilt-card');
+            container.addEventListener('mousemove', (e) => {
+                const rect = container.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                const centerX = rect.width / 2;
+                const centerY = rect.height / 2;
+                const rotateX = (y - centerY) / 10;
+                const rotateY = (centerX - x) / 10;
+                card.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.02)`;
+            });
+            container.addEventListener('mouseleave', () => {
+                card.style.transform = `rotateX(0deg) rotateY(0deg) scale(1)`;
+            });
+        });
+    </script>
+</body>
+
+</html>

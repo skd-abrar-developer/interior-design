@@ -1,0 +1,1106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Niddo Architecture</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.19/bundled/lenis.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Jost:wght@300;400;600&family=Plus+Jakarta+Sans:wght@300;400;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Swiper.js CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+
+<body class="bg-white">
+
+    <div class="noise"></div>
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Dynamic Header -->
+    <div id="header-placeholder"></div>
+
+    <!-- About Hero Section -->
+    <section class="about-hero-niddo">
+        <div class="about-hero-box">
+
+            <div class="about-hero-bg"></div>
+            <div class="about-hero-overlay"></div>
+            <div class="about-hero-frame"></div>
+
+            <div class="about-hero-content">
+                <h1>About us</h1>
+
+                <div class="about-breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span></span>
+                    <p>About us</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <style>
+        .about-hero-niddo {
+            background: #ffffff;
+
+            /* ✅ reduced ALL outer space */
+            padding: 10px 20px 20px;
+        }
+
+        .about-hero-box {
+            position: relative;
+            min-height: 520px;
+            border-radius: 32px;
+            overflow: hidden;
+            background: #f2f3ee;
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.05);
+            margin-top: 10px;
+
+            /* diagonal cut */
+            clip-path: polygon(0 0,
+                    100% 0,
+                    100% calc(100% - 70px),
+                    calc(100% - 100px) 100%,
+                    0 100%);
+        }
+
+        @media (max-width: 768px) {
+            .about-hero-niddo {
+                padding: 100px 15px 15px !important; /* Added top padding for header room */
+            }
+
+            .about-hero-box {
+                min-height: 380px !important;
+                margin-top: 0 !important;
+                clip-path: polygon(0 0, 100% 0, 100% calc(100% - 40px), calc(100% - 60px) 100%, 0 100%) !important; /* Softened cut */
+            }
+
+            .about-hero-content h1 {
+                font-size: 42px !important;
+            }
+        }
+
+        .about-hero-bg {
+            position: absolute;
+            inset: 0;
+            background-image: url("https://i.pinimg.com/736x/d4/02/8f/d4028fa0dfeed8cc1d7ec655d6890532.jpg");
+            background-size: cover;
+            background-position: center;
+            transform: scale(1.08);
+            animation: aboutHeroZoom 1.8s cubic-bezier(.22, 1, .36, 1) forwards;
+        }
+
+        .about-hero-overlay {
+            position: absolute;
+            inset: 0;
+            background:
+                linear-gradient(90deg, rgba(21, 21, 21, 0.72), rgba(21, 21, 21, 0.22)),
+                linear-gradient(to top, rgba(0, 0, 0, 0.35), transparent 55%);
+        }
+
+        .about-hero-frame {
+            position: absolute;
+            inset: 18px;
+            /* tighter inner frame */
+            border: 1px solid rgba(255, 255, 255, 0.35);
+            border-radius: 24px;
+            z-index: 2;
+            pointer-events: none;
+        }
+
+        .about-hero-content {
+            position: relative;
+            z-index: 3;
+            min-height: 520px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+
+            /* balanced padding */
+            padding: 80px 70px;
+
+            color: #fff;
+            animation: aboutFadeUp 1.2s cubic-bezier(.22, 1, .36, 1) forwards;
+        }
+
+        .about-hero-content h1 {
+            margin: 0 0 20px;
+            font-family: Inter, sans-serif;
+            font-size: clamp(3.5rem, 7vw, 7rem);
+            line-height: 1;
+            font-weight: 600;
+            letter-spacing: -0.05em;
+        }
+
+        .about-breadcrumb {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .about-breadcrumb a,
+        .about-breadcrumb p {
+            margin: 0;
+            font-family: Poppins, sans-serif;
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+        }
+
+        .about-breadcrumb span {
+            width: 36px;
+            height: 1px;
+            background: #e4ed64;
+        }
+
+        /* animations */
+        @keyframes aboutFadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(60px);
+                filter: blur(8px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+                filter: blur(0);
+            }
+        }
+
+        @keyframes aboutHeroZoom {
+            from {
+                transform: scale(1.14);
+            }
+
+            to {
+                transform: scale(1.04);
+            }
+        }
+
+        /* responsive */
+        @media (max-width: 768px) {
+            .about-hero-niddo {
+                padding: 100px 15px 15px !important;
+            }
+
+            .about-hero-box {
+                min-height: 380px !important;
+                margin-top: 0 !important;
+                clip-path: polygon(0 0, 100% 0, 100% calc(100% - 40px), calc(100% - 60px) 100%, 0 100%) !important;
+            }
+
+            .about-hero-content {
+                min-height: 380px !important;
+                padding: 40px 25px !important;
+            }
+
+            .about-hero-content h1 {
+                font-size: 42px !important;
+            }
+
+            .about-hero-frame {
+                inset: 12px !important;
+                border-radius: 18px !important;
+            }
+
+            /* Vision & Mission Mobile Cleanup */
+            .niddo-vision-mission {
+                padding: 60px 0 !important;
+            }
+
+            .vm-header {
+                grid-template-columns: 1fr !important;
+                gap: 30px !important;
+                margin-bottom: 40px !important;
+            }
+
+            .vm-header-left h2 {
+                font-size: 32px !important;
+            }
+
+            .vm-grid {
+                grid-template-columns: 1fr !important;
+                gap: 40px !important;
+            }
+
+            .vm-card {
+                padding: 25px !important;
+                border-radius: 24px !important;
+            }
+
+            .vm-card-icon {
+                width: 50px !important;
+                height: 50px !important;
+                font-size: 18px !important;
+            }
+
+            .team-img {
+                height: 350px !important;
+            }
+
+            .house-img {
+                height: 300px !important;
+                border-radius: 80px 20px 80px 20px !important;
+            }
+
+            .rotating-badge-container {
+                left: -20px !important;
+                bottom: -30px !important;
+                transform: scale(0.7) !important;
+            }
+
+            .vm-bottom-cards {
+                grid-template-columns: 1fr !important; /* Stack these too to avoid mess */
+                gap: 20px !important;
+            }
+        }
+    </style>
+    <!-- ABOUT PAGE BODY AFTER HERO -->
+    <main class="niddo-about-page">
+
+        <!-- Vision & Mission Section -->
+        <section class="niddo-vision-mission">
+            <div class="about-container">
+                <!-- Header Row -->
+                <div class="vm-header reveal-up">
+                    <div class="vm-header-left">
+                        <div class="mini-label"><span></span> About us</div>
+                        <h2>Helping You Find The Perfect Property With Confidence</h2>
+                    </div>
+                    <div class="vm-header-right">
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec
+                            ullamcorper mattis, pulvinar dapibus leo.</p>
+                    </div>
+                </div>
+
+                <!-- Main Content Grid -->
+                <div class="vm-grid">
+                    <!-- Left Column -->
+                    <div class="vm-col-left">
+                        <!-- Our Values Card -->
+                        <div class="vm-card value-card-horizontal reveal-up">
+                            <div class="vm-card-icon"><i class="fas fa-award"></i></div>
+                            <div class="vm-card-content">
+                                <h3>Our Values</h3>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec
+                                    ullamcorper mattis.</p>
+                            </div>
+                        </div>
+
+                        <!-- Team Image -->
+                        <div class="vm-image-wrapper team-img reveal-up delay-1">
+                            <img src="https://i.pinimg.com/1200x/2d/c2/b4/2dc2b4b938915341ef7d5856a9e91ae9.jpg"
+                                alt="Our Team">
+                        </div>
+                    </div>
+
+                    <!-- Right Column -->
+                    <div class="vm-col-right">
+                        <!-- House Image -->
+                        <div class="house-img-container reveal-up">
+                            <div class="vm-image-wrapper house-img">
+                                <img src="https://i.pinimg.com/736x/44/cf/78/44cf78587f90a33fa9f76851ae13df88.jpg"
+                                    alt="Modern House">
+                            </div>
+
+                            <!-- Rotating Badge (Moved outside overflow:hidden wrapper) -->
+                            <div class="rotating-badge-container">
+                                <div class="rotating-badge">
+                                    <svg viewBox="0 0 100 100" width="140" height="140">
+                                        <defs>
+                                            <path id="circlePath"
+                                                d="M 50, 50 m -37, 0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0" />
+                                        </defs>
+                                        <text font-size="9" font-weight="600" fill="currentColor">
+                                            <textPath xlink:href="#circlePath">
+                                                LUXURY PROPERTY • PREMIUM LOCATION • LUXURY PROPERTY •
+                                            </textPath>
+                                        </text>
+                                    </svg>
+                                    <div class="badge-center">
+                                        <i class="fas fa-arrow-up-right"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Mission & Vision Cards Row -->
+                        <div class="vm-bottom-cards">
+                            <div class="vm-card reveal-up delay-2">
+                                <div class="vm-card-icon small"><i class="fas fa-bullseye"></i></div>
+                                <h3>Our Mission</h3>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec
+                                    ullamcorper mattis.</p>
+                            </div>
+                            <div class="vm-card reveal-up delay-3">
+                                <div class="vm-card-icon small"><i class="fas fa-eye"></i></div>
+                                <h3>Our Vision</h3>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec
+                                    ullamcorper mattis.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Expert Section (Niddo Reference) -->
+        <section id="experts" class="py-24 bg-white">
+            <div class="container-full">
+                <!-- Section Header -->
+                <div class="flex flex-col md:flex-row md:items-end justify-between mb-16">
+                    <div class="max-w-[600px]">
+                        <div class="flex items-center gap-3 mb-4 expert-rush-header">
+                            <div class="w-10 h-[1px] bg-[#CDDB63]"></div>
+                            <span class="text-[14px] font-semibold text-[#004d5a] uppercase tracking-[0.2em]">Our
+                                Experts</span>
+                        </div>
+                        <h2 class="text-[46px] font-semibold text-[#004d5a] leading-[1.1] expert-rush-header">
+                            Meet Our Visionary <br> Architectural Team
+                        </h2>
+                    </div>
+                    <div class="mt-8 md:mt-0 expert-rush-header">
+                        <a href="#" class="niddo-pill-btn">
+                            <span class="btn-text">View All Members</span>
+                            <div class="btn-icon-circle">
+                                <i class="fas fa-arrow-right"></i>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Expert Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Expert 1 -->
+                    <div class="expert-card expert-rush-1">
+                        <div class="expert-img-container">
+                            <img src="https://i.pinimg.com/1200x/b4/e4/a9/b4e4a98882d65cd98dd6b8ef8e159828.jpg"
+                                alt="Julian R. Sterling">
+                            <div class="social-cutout">
+                                <div class="share-trigger">
+                                    <i class="fas fa-share-alt"></i>
+                                </div>
+                                <div class="social-stack">
+                                    <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                                    <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                                    <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="expert-info">
+                            <h3>Julian R. Sterling</h3>
+                            <p>Principal Architect</p>
+                        </div>
+                    </div>
+
+                    <!-- Expert 2 -->
+                    <div class="expert-card expert-rush-2">
+                        <div class="expert-img-container">
+                            <img src="https://i.pinimg.com/736x/d2/fa/a3/d2faa3339b31f500a1c5655ce21579a6.jpg"
+                                alt="Elena V. Thorne">
+                            <div class="social-cutout">
+                                <div class="share-trigger">
+                                    <i class="fas fa-share-alt"></i>
+                                </div>
+                                <div class="social-stack">
+                                    <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                                    <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                                    <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="expert-info">
+                            <h3>Elena V. Thorne</h3>
+                            <p>Interior Designer</p>
+                        </div>
+                    </div>
+
+                    <!-- Expert 3 -->
+                    <div class="expert-card expert-rush-3">
+                        <div class="expert-img-container">
+                            <img src="https://i.pinimg.com/736x/98/d4/e3/98d4e3c28316349f3f7ccc976929e986.jpg"
+                                alt="Marcus J. West">
+                            <div class="social-cutout">
+                                <div class="share-trigger">
+                                    <i class="fas fa-share-alt"></i>
+                                </div>
+                                <div class="social-stack">
+                                    <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                                    <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                                    <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="expert-info">
+                            <h3>Marcus J. West</h3>
+                            <p>Lead Engineer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Success Stats Section (Success Section from Niddo) -->
+        <section id="success-stats" class="success-stats">
+            <div class="container-full">
+                <div class="stats-grid">
+                    <div class="stat-glass-card stat-rush-1">
+                        <div class="stat-number" data-target="20">0</div>
+                        <div class="stat-label">Years Experience</div>
+                    </div>
+                    <div class="stat-glass-card stat-rush-2">
+                        <div class="stat-number" data-target="100">0</div>
+                        <div class="stat-label">Client Satisfaction</div>
+                    </div>
+                    <div class="stat-glass-card stat-rush-3">
+                        <div class="stat-number" data-target="150">0</div>
+                        <div class="stat-label">Projects Completed</div>
+                    </div>
+                    <div class="stat-glass-card stat-rush-4">
+                        <div class="stat-number" data-target="12">0</div>
+                        <div class="stat-label">Design Awards</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonial Section (Niddo Reference Perfect Match) -->
+        <section id="testimonials" class="testimonial-section-niddo">
+            <div class="container-full">
+                <div class="testimonial-container-asymmetric testimonial-rush-header">
+                    <div class="testimonial-content-left">
+                        <div class="flex items-center gap-3 mb-6">
+                            <div class="w-8 h-8 rounded-full bg-[#CDDB63] flex items-center justify-center">
+                                <i class="fas fa-building text-[#004d5a] text-[10px]"></i>
+                            </div>
+                            <span
+                                class="text-[12px] font-bold text-[#CDDB63] uppercase tracking-[0.3em]">Testimonial</span>
+                        </div>
+                        <h2 class="text-[42px] font-semibold text-[#004d5a] leading-[1.2] mb-8">
+                            What Clients Say <br> About This Property
+                        </h2>
+                        <p class="text-gray-500 text-base mb-10 leading-relaxed max-w-sm">
+                            We take pride in delivering architectural excellence that resonates with our clients'
+                            lifestyles.
+                        </p>
+                        <div class="trust-badge">
+                            <div class="avatar-stack">
+                                <img src="https://i.pravatar.cc/150?u=1" alt="User">
+                                <img src="https://i.pravatar.cc/150?u=2" alt="User">
+                                <img src="https://i.pravatar.cc/150?u=3" alt="User">
+                                <img src="https://i.pravatar.cc/150?u=4" alt="User">
+                            </div>
+                            <div class="trust-info">
+                                <div class="stars-lime">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <div class="verified-text">10K+ Verified Customer Reviews</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper swiper-testimonial">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <div class="testimonial-slide-card">
+                                    <div class="testimonial-slide-bg">
+                                        <img src="https://i.pinimg.com/1200x/04/b6/02/04b6024cfecb6e970b89b4ddb0d2abf9.jpg"
+                                            alt="Luxury Architecture">
+                                    </div>
+                                    <div class="stars-lime text-xl mb-4">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                    <p class="quote-text">"The attention to detail and spatial logic in this property is
+                                        unmatched. It truly feels like a visionary masterpiece."</p>
+                                    <h4 class="author-name">Michael Anderson</h4>
+                                    <p class="author-pos">Real Estate Investor</p>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="testimonial-slide-card">
+                                    <div class="testimonial-slide-bg">
+                                        <img src="https://i.pinimg.com/1200x/04/b6/02/04b6024cfecb6e970b89b4ddb0d2abf9.jpg"
+                                            alt="Luxury Architecture">
+                                    </div>
+                                    <div class="stars-lime text-xl mb-4">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                    <p class="quote-text">"An incredible blend of minimalist design and high-tech
+                                        living. The team surpassed all my expectations."</p>
+                                    <h4 class="author-name">Sarah Thompson</h4>
+                                    <p class="author-pos">Interior Enthusiast</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+    </main>
+
+    <style>
+        :root {
+            --niddo-dark: #151515;
+            --niddo-text: #212121;
+            --niddo-bg: #f2f3ee;
+            --niddo-accent: #025466;
+            --niddo-lime: #e4ed64;
+        }
+
+        .niddo-about-page {
+            background: #fff;
+            color: var(--niddo-dark);
+        }
+
+        .about-container {
+            width: min(1280px, 92%);
+            margin: auto;
+        }
+
+        /* Vision & Mission Section */
+        .niddo-vision-mission {
+            padding: 100px 0;
+            background: #fff;
+        }
+
+        .vm-header {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 80px;
+            align-items: flex-end;
+            margin-bottom: 80px;
+        }
+
+        .vm-header-left h2 {
+            margin: 0;
+            font-family: Inter, sans-serif;
+            font-size: clamp(2.6rem, 4.5vw, 4.5rem);
+            line-height: 1.1;
+            font-weight: 600;
+            letter-spacing: -0.05em;
+            color: var(--niddo-dark);
+        }
+
+        .vm-header-right p {
+            margin: 0;
+            font: 400 17px/1.7 Poppins, sans-serif;
+            color: rgba(33, 33, 33, 0.65);
+        }
+
+        .vm-grid {
+            display: grid;
+            grid-template-columns: 0.9fr 1.1fr;
+            gap: 30px;
+            align-items: start;
+        }
+
+        .vm-col-left,
+        .vm-col-right {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        .vm-card {
+            background: #fff;
+            padding: 40px;
+            border-radius: 32px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.04);
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+            position: relative;
+            border: 1px solid rgba(0, 0, 0, 0.03);
+        }
+
+        .vm-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.08);
+        }
+
+        .value-card-horizontal {
+            display: flex;
+            gap: 24px;
+            align-items: flex-start;
+        }
+
+        .vm-card-icon {
+            width: 64px;
+            height: 64px;
+            border-radius: 50%;
+            background: var(--niddo-lime);
+            color: var(--niddo-accent);
+            display: grid;
+            place-items: center;
+            font-size: 24px;
+            flex-shrink: 0;
+        }
+
+        .vm-card-icon.small {
+            width: 54px;
+            height: 54px;
+            font-size: 20px;
+            margin-bottom: 24px;
+        }
+
+        .vm-card h3 {
+            margin: 0 0 12px;
+            font: 600 24px Inter, sans-serif;
+            color: var(--niddo-dark);
+        }
+
+        .vm-card p {
+            margin: 0;
+            font: 400 15px/1.6 Poppins, sans-serif;
+            color: rgba(33, 33, 33, 0.6);
+        }
+
+        .vm-image-wrapper {
+            position: relative;
+            overflow: hidden;
+            border-radius: 32px;
+        }
+
+        .team-img {
+            height: 580px;
+        }
+
+        .house-img-container {
+            position: relative;
+        }
+
+        .house-img {
+            height: 420px;
+            /* Precise architectural cut style */
+            border-radius: 160px 30px 160px 30px;
+        }
+
+        .vm-image-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.8s cubic-bezier(0.2, 0, 0.2, 1);
+        }
+
+        .vm-image-wrapper:hover img {
+            transform: scale(1.08);
+        }
+
+        .vm-bottom-cards {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+        }
+
+        /* Rotating Badge Styles */
+        .rotating-badge-container {
+            position: absolute;
+            left: -70px;
+            /* Overlaps the left edge */
+            bottom: -70px;
+            /* Overlaps the bottom edge */
+            z-index: 10;
+        }
+
+        .rotating-badge {
+            width: 140px;
+            height: 140px;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: var(--niddo-lime);
+            border-radius: 50%;
+            color: var(--niddo-dark);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .rotating-badge svg {
+            animation: rotateText 12s linear infinite;
+            overflow: visible;
+            width: 100%;
+            height: 100%;
+        }
+
+        @keyframes rotateText {
+            from {
+                transform: rotate(0deg);
+            }
+
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        .badge-center {
+            position: absolute;
+            width: 60px;
+            height: 60px;
+            background: var(--niddo-accent);
+            border-radius: 50%;
+            display: grid;
+            place-items: center;
+            color: #fff;
+            font-size: 18px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .experts-section,
+        .partners-section {
+            padding: 100px 0;
+        }
+
+        .section-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: end;
+            gap: 40px;
+            margin-bottom: 60px;
+        }
+
+        .view-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            padding: 16px 28px;
+            border-radius: 999px;
+            background: var(--niddo-lime);
+            color: var(--niddo-dark);
+            text-decoration: none;
+            font: 700 12px Poppins, sans-serif;
+            letter-spacing: .14em;
+            text-transform: uppercase;
+        }
+
+        .view-btn.dark {
+            background: var(--niddo-accent);
+            color: #fff;
+        }
+
+        .experts-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 26px;
+        }
+
+        .expert-card {
+            position: relative;
+        }
+
+        .expert-image {
+            position: relative;
+            height: 460px;
+            overflow: hidden;
+            border-radius: 24px;
+            margin-bottom: 24px;
+        }
+
+        .expert-image::before {
+            content: "";
+            position: absolute;
+            inset: 14px;
+            border: 1px solid rgba(255, 255, 255, .4);
+            border-radius: 16px;
+            z-index: 2;
+            pointer-events: none;
+        }
+
+        .expert-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: 1s cubic-bezier(.22, 1, .36, 1);
+        }
+
+        .expert-card:hover img {
+            transform: scale(1.08);
+        }
+
+        .socials {
+            position: absolute;
+            left: 24px;
+            bottom: 24px;
+            display: flex;
+            gap: 10px;
+            z-index: 3;
+        }
+
+        .socials a {
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            display: grid;
+            place-items: center;
+            background: #fff;
+            color: var(--niddo-dark);
+            font-size: 13px;
+        }
+
+        .stats-strip {
+            margin-top: 70px;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            background: #fff;
+            border-radius: 24px;
+            overflow: hidden;
+        }
+
+        .stats-strip div {
+            padding: 34px;
+            border-right: 1px solid rgba(0, 0, 0, .08);
+        }
+
+        .stats-strip div:last-child {
+            border-right: 0;
+        }
+
+        .stats-strip h3 {
+            margin: 0 0 8px;
+            font: 600 48px/1 Inter, sans-serif;
+            color: var(--niddo-accent);
+        }
+
+        .stats-strip p {
+            margin: 0;
+            font: 700 11px Poppins, sans-serif;
+            letter-spacing: .2em;
+            text-transform: uppercase;
+            color: rgba(33, 33, 33, .55);
+        }
+
+        .testimonial-section {
+            padding: 110px 0;
+            background: var(--niddo-accent);
+            color: #fff;
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: .9fr 1.1fr;
+            gap: 70px;
+            align-items: center;
+        }
+
+        .testimonial-left p {
+            color: rgba(255, 255, 255, .7);
+            margin-top: 24px;
+        }
+
+        .avatar-stack {
+            display: flex;
+            margin: 42px 0 22px;
+        }
+
+        .avatar-stack img {
+            width: 58px;
+            height: 58px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid var(--niddo-accent);
+            margin-left: -14px;
+        }
+
+        .avatar-stack img:first-child {
+            margin-left: 0;
+        }
+
+        .testimonial-left h3 {
+            margin: 0;
+            font: 600 28px Inter, sans-serif;
+        }
+
+        .testimonial-card {
+            background: #fff;
+            color: var(--niddo-dark);
+            padding: 54px;
+            border-radius: 28px;
+            position: relative;
+        }
+
+        .stars {
+            color: var(--niddo-lime);
+            letter-spacing: 4px;
+            margin-bottom: 26px;
+        }
+
+        .testimonial-card p {
+            font: 400 20px/1.75 Poppins, sans-serif;
+            color: rgba(33, 33, 33, .7);
+            margin: 0 0 30px;
+        }
+
+        .testimonial-card h4 {
+            margin: 0 0 6px;
+            font: 600 22px Inter, sans-serif;
+        }
+
+        .testimonial-card span {
+            color: rgba(33, 33, 33, .55);
+        }
+
+        .services-list {
+            border-top: 1px solid rgba(0, 0, 0, .08);
+        }
+
+        .service-line {
+            display: grid;
+            grid-template-columns: 80px 1fr 1.2fr 60px;
+            align-items: center;
+            gap: 30px;
+            padding: 34px 0;
+            border-bottom: 1px solid rgba(0, 0, 0, .08);
+            transition: .4s ease;
+        }
+
+        .service-line:hover {
+            padding-left: 24px;
+            background: var(--niddo-bg);
+        }
+
+        .service-line span {
+            font: 600 18px Inter, sans-serif;
+            color: var(--niddo-accent);
+        }
+
+        .service-line i {
+            width: 54px;
+            height: 54px;
+            border-radius: 50%;
+            background: #e4ed6421;
+            color: var(--niddo-accent);
+            display: grid;
+            place-items: center;
+        }
+
+        .partners-section h2 {
+            text-align: center;
+            max-width: 850px;
+            margin: 0 auto 54px;
+        }
+
+        .partner-grid {
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            gap: 18px;
+        }
+
+        .partner-grid div {
+            height: 110px;
+            border-radius: 20px;
+            background: #fff;
+            display: grid;
+            place-items: center;
+            font: 700 13px Poppins, sans-serif;
+            letter-spacing: .25em;
+            color: rgba(21, 21, 21, .35);
+        }
+
+        /* Animation */
+        .reveal-up {
+            opacity: 0;
+            transform: translateY(70px);
+            filter: blur(8px);
+            transition: opacity 1s ease, transform 1.1s cubic-bezier(.22, 1, .36, 1), filter 1s ease;
+        }
+
+        .reveal-up.active {
+            opacity: 1;
+            transform: translateY(0);
+            filter: blur(0);
+        }
+
+        .delay-1 {
+            transition-delay: .1s;
+        }
+
+        .delay-2 {
+            transition-delay: .18s;
+        }
+
+        .delay-3 {
+            transition-delay: .26s;
+        }
+
+        .delay-4 {
+            transition-delay: .34s;
+        }
+
+        @media(max-width:991px) {
+
+            .about-values-top,
+            .testimonial-grid {
+                grid-template-columns: 1fr;
+                gap: 36px;
+            }
+
+            .values-grid,
+            .experts-grid,
+            .stats-strip,
+            .partner-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .value-card,
+            .stats-strip div {
+                border-right: 0;
+                border-bottom: 1px solid rgba(0, 0, 0, .08);
+            }
+
+            .section-head {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .service-line {
+                grid-template-columns: 1fr;
+                gap: 14px;
+            }
+        }
+    </style>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const reveals = document.querySelectorAll(".reveal-up");
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) entry.target.classList.add("active");
+                });
+            }, { threshold: 0.12 });
+
+            reveals.forEach(el => observer.observe(el));
+        });
+    </script>
+
+
+
+    <!-- Dynamic Footer -->
+    <div id="footer-placeholder"></div>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

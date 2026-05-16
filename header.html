@@ -1,0 +1,37 @@
+<header class="fixed w-full top-0 z-50 transition-all duration-500 flex items-center h-24">
+    <!-- Logo Area -->
+    <div class="header-logo-area flex items-center px-[5%] z-10">
+        <div class="logo">
+            <a href="index.html">
+                <img src="assets/logos/niddo-logo.png" alt="NIDDO" class="h-10 w-auto">
+            </a>
+        </div>
+    </div>
+
+    <!-- Decorative Polygon (Desktop Only) -->
+    <div class="header-split-polygon h-full ml-auto"></div>
+
+    <!-- Navigation Menu (Slide-out on Mobile) -->
+    <nav class="hidden lg:flex items-center gap-14" id="main-nav">
+        <a href="index.html" class="nav-link text-charcoal font-bold uppercase tracking-[0.2em] text-[12px] hover:text-primary transition-all duration-300">Home</a>
+        <a href="about.html" class="nav-link text-charcoal font-bold uppercase tracking-[0.2em] text-[12px] hover:text-primary transition-all duration-300">About</a>
+        <div class="nav-item-dropdown relative group h-full flex items-center">
+            <a href="services.html" class="nav-link text-charcoal font-bold uppercase tracking-[0.2em] text-[12px] hover:text-primary transition-all duration-300 flex items-center gap-2">Services <i class="fas fa-chevron-down text-[8px] opacity-70"></i></a>
+            <div class="dropdown-menu absolute top-full left-0 w-64 bg-white border border-black/5 shadow-2xl py-6 px-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 translate-y-4 group-hover:translate-y-0 rounded-2xl z-[1001]">
+                <a href="residential-design.html" class="block px-6 py-3 text-[11px] font-bold uppercase tracking-wider text-charcoal hover:text-primary hover:pl-10 hover:bg-[#f2f3ee]/50 transition-all duration-300 rounded-lg">Residential Design</a>
+                <a href="commercial-design.html" class="block px-6 py-3 text-[11px] font-bold uppercase tracking-wider text-charcoal hover:text-primary hover:pl-10 hover:bg-[#f2f3ee]/50 transition-all duration-300 rounded-lg">Commercial Architecture</a>
+                <a href="landscape-architecture.html" class="block px-6 py-3 text-[11px] font-bold uppercase tracking-wider text-charcoal hover:text-primary hover:pl-10 hover:bg-[#f2f3ee]/50 transition-all duration-300 rounded-lg">Landscape Planning</a>
+            </div>
+        </div>
+        <a href="portfolio.html" class="nav-link text-charcoal font-bold uppercase tracking-[0.2em] text-[12px] hover:text-primary transition-all duration-300">Portfolio</a>
+        <a href="contact.html" class="nav-link text-charcoal font-bold uppercase tracking-[0.2em] text-[12px] hover:text-primary transition-all duration-300">Contact</a>
+    </nav>
+
+    <!-- Mobile Trigger (Hamburger) -->
+    <div class="mobile-nav-toggle lg:hidden fixed right-6 top-6" id="mobile-toggle">
+        <i class="fas fa-bars"></i>
+    </div>
+
+    <!-- Mobile Overlay -->
+    <div class="mobile-overlay" id="mobile-overlay"></div>
+</header>

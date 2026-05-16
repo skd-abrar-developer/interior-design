@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Niddo Architecture</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.19/bundled/lenis.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-white">
+
+    <div class="noise"></div>
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Dynamic Header -->
+    <div id="header-placeholder"></div>
+
+    <!-- Contact Hero Section -->
+    <section class="contact-hero-niddo">
+        <div class="contact-hero-box">
+
+            <div class="contact-hero-bg"></div>
+            <div class="contact-hero-overlay"></div>
+            <div class="contact-hero-frame"></div>
+
+            <div class="contact-hero-content">
+                <h1 class="reveal-up">Get in Touch</h1>
+
+                <div class="contact-breadcrumb reveal-up delay-1">
+                    <a href="index.html">Home</a>
+                    <span></span>
+                    <p>Contact Us</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Main Section -->
+    <section class="contact-main-niddo py-32">
+        <div class="container-niddo">
+            <div class="grid lg:grid-cols-2 gap-24">
+                
+                <!-- Contact Info -->
+                <div class="contact-info-wrap">
+                    <span class="section-label-niddo reveal-left">Contact Us</span>
+                    <h2 class="section-title-niddo mb-12 reveal-left delay-1">Let's build something <br> remarkable together</h2>
+                    
+                    <div class="contact-cards-grid grid sm:grid-cols-2 gap-8 mt-16">
+                        
+                        <!-- Address -->
+                        <div class="contact-card-niddo reveal-up">
+                            <div class="card-icon-niddo">
+                                <i class="fas fa-location-dot"></i>
+                            </div>
+                            <h3>Our Studio</h3>
+                            <p>123 Architectural Way, <br> Design District, NY 10001</p>
+                        </div>
+
+                        <!-- Phone -->
+                        <div class="contact-card-niddo reveal-up delay-1">
+                            <div class="card-icon-niddo">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <h3>Phone</h3>
+                            <p>+1 (555) 123-4567 <br> +1 (555) 987-6543</p>
+                        </div>
+
+                        <!-- Email -->
+                        <div class="contact-card-niddo reveal-up delay-2">
+                            <div class="card-icon-niddo">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <h3>Email Us</h3>
+                            <p>hello@niddo.com <br> project@niddo.com</p>
+                        </div>
+
+                        <!-- Support -->
+                        <div class="contact-card-niddo reveal-up delay-3">
+                            <div class="card-icon-niddo">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <h3>Working Hours</h3>
+                            <p>Mon - Fri: 9:00 - 18:00 <br> Sat - Sun: Closed</p>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-wrap reveal-right delay-2">
+                    <form id="contact-form-niddo" class="p-12 bg-dark rounded-[40px] relative overflow-hidden">
+                        <div class="form-bg-glow"></div>
+                        
+                        <div class="grid md:grid-cols-2 gap-8 mb-8">
+                            <div class="form-group-niddo">
+                                <label>Full Name</label>
+                                <input type="text" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group-niddo">
+                                <label>Email Address</label>
+                                <input type="email" placeholder="john@example.com" required>
+                            </div>
+                        </div>
+
+                        <div class="grid md:grid-cols-2 gap-8 mb-8">
+                            <div class="form-group-niddo">
+                                <label>Phone Number</label>
+                                <input type="tel" placeholder="+1 234 567 890">
+                            </div>
+                            <div class="form-group-niddo">
+                                <label>Subject</label>
+                                <select required>
+                                    <option value="" disabled selected>Select Subject</option>
+                                    <option>Residential Design</option>
+                                    <option>Commercial Project</option>
+                                    <option>Interior Consultation</option>
+                                    <option>Other</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group-niddo mb-12">
+                            <label>Your Message</label>
+                            <textarea rows="5" placeholder="Tell us about your project..."></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-btn-niddo">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section-niddo pb-32">
+        <div class="container-niddo">
+            <div class="map-container-niddo reveal-up">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.142293761327!2d-73.98731968459391!3d40.75889497932681!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c2585070081511%3A0xd56d90161471790!2sTimes%20Square!5e0!3m2!1sen!2sus!4v1680000000000!5m2!1sen!2sus" 
+                    width="100%" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dynamic Footer -->
+    <div id="footer-placeholder"></div>
+
+    <style>
+        :root {
+            --niddo-dark: #151515;
+            --niddo-lime: #e4ed64;
+            --niddo-accent: #025466;
+            --niddo-bg: #f2f3ee;
+        }
+
+        .container-niddo {
+            width: min(1280px, 94%);
+            margin: auto;
+        }
+
+        /* Hero Section */
+        .contact-hero-niddo {
+            background: #ffffff;
+            padding: 10px 20px 20px;
+        }
+
+        .contact-hero-box {
+            position: relative;
+            min-height: 480px;
+            border-radius: 32px;
+            overflow: hidden;
+            background: #f2f3ee;
+            margin-top: 10px;
+            clip-path: polygon(0 0, 100% 0, 100% calc(100% - 60px), calc(100% - 80px) 100%, 0 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .contact-hero-bg {
+            position: absolute;
+            inset: 0;
+            background-image: url("https://i.pinimg.com/1200x/60/44/87/60448711ebb48369ac7c44014af14c1b.jpg");
+            background-size: cover;
+            background-position: center;
+            transform: scale(1.08);
+            animation: heroZoom 1.8s cubic-bezier(.16, 1, .3, 1) forwards;
+        }
+
+        @keyframes heroZoom {
+            to { transform: scale(1); }
+        }
+
+        .contact-hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.3));
+        }
+
+        .contact-hero-frame {
+            position: absolute;
+            inset: 18px;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 24px;
+            z-index: 2;
+        }
+
+        .contact-hero-content {
+            position: relative;
+            z-index: 3;
+            text-align: center;
+            color: #ffffff;
+        }
+
+        .contact-hero-content h1 {
+            color: #ffffff;
+            font-size: clamp(3rem, 7vw, 5.5rem);
+            font-weight: 700;
+            font-family: Inter, sans-serif;
+            margin-bottom: 20px;
+            letter-spacing: -0.04em;
+            line-height: 1;
+            text-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        .contact-breadcrumb {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .contact-breadcrumb a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 13px;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+
+        .contact-breadcrumb span {
+            width: 4px;
+            height: 4px;
+            background: var(--niddo-lime);
+            border-radius: 50%;
+        }
+
+        .contact-breadcrumb p {
+            color: var(--niddo-lime);
+            font-weight: 600;
+            font-size: 13px;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+
+        /* Contact Info */
+        .section-label-niddo {
+            display: inline-block;
+            font-size: 12px;
+            font-weight: 800;
+            color: var(--niddo-accent);
+            text-transform: uppercase;
+            letter-spacing: 0.3em;
+            margin-bottom: 20px;
+        }
+
+        .section-title-niddo {
+            font-size: clamp(2.5rem, 4vw, 3.5rem);
+            font-weight: 700;
+            line-height: 1.1;
+            color: var(--niddo-dark);
+        }
+
+        .contact-card-niddo {
+            padding: 40px;
+            background: #fff;
+            border: 1px solid rgba(0, 0, 0, 0.05);
+            border-radius: 30px;
+            transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .contact-card-niddo:hover {
+            transform: translateY(-10px);
+            border-color: var(--niddo-lime);
+            box-shadow: 0 40px 80px rgba(0, 0, 0, 0.05);
+        }
+
+        .card-icon-niddo {
+            width: 60px;
+            height: 60px;
+            background: var(--niddo-dark);
+            color: var(--niddo-lime);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            border-radius: 18px;
+            margin-bottom: 24px;
+            transition: all 0.5s ease;
+        }
+
+        .contact-card-niddo:hover .card-icon-niddo {
+            transform: scale(1.1) rotate(10deg);
+            background: var(--niddo-accent);
+        }
+
+        .contact-card-niddo h3 {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: var(--niddo-dark);
+        }
+
+        .contact-card-niddo p {
+            color: #666;
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        /* Contact Form */
+        .contact-form-wrap {
+            position: relative;
+        }
+
+        .bg-dark { background-color: var(--niddo-dark); }
+
+        .form-bg-glow {
+            position: absolute;
+            top: -20%;
+            right: -20%;
+            width: 50%;
+            height: 50%;
+            background: radial-gradient(circle, rgba(228, 237, 100, 0.1), transparent 70%);
+            z-index: 0;
+        }
+
+        .form-group-niddo {
+            position: relative;
+            z-index: 1;
+        }
+
+        .form-group-niddo label {
+            display: block;
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 12px;
+        }
+
+        .form-group-niddo input,
+        .form-group-niddo select,
+        .form-group-niddo textarea {
+            width: 100%;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 18px 24px;
+            color: white;
+            font-size: 15px;
+            transition: all 0.4s ease;
+        }
+
+        .form-group-niddo input:focus,
+        .form-group-niddo select:focus,
+        .form-group-niddo textarea:focus {
+            outline: none;
+            border-color: var(--niddo-lime);
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+        .form-group-niddo select option {
+            background: var(--niddo-dark);
+        }
+
+        .submit-btn-niddo {
+            width: 100%;
+            background: var(--niddo-lime);
+            color: var(--niddo-dark);
+            padding: 22px;
+            border-radius: 100px;
+            font-weight: 800;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+            position: relative;
+            z-index: 1;
+        }
+
+        .submit-btn-niddo:hover {
+            background: white;
+            transform: scale(1.02);
+        }
+
+        .submit-btn-niddo i {
+            font-size: 16px;
+            transition: transform 0.4s ease;
+        }
+
+        .submit-btn-niddo:hover i {
+            transform: translateX(5px) translateY(-5px);
+        }
+
+        /* Map */
+        .map-container-niddo {
+            border-radius: 40px;
+            overflow: hidden;
+            box-shadow: 0 40px 100px rgba(0, 0, 0, 0.1);
+            border: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        .map-container-niddo iframe {
+            filter: grayscale(1) contrast(1.2) invert(0.05);
+        }
+
+        /* Reveal Animations */
+        .reveal-up {
+            opacity: 0;
+            transform: translateY(60px);
+            transition: all 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .reveal-left {
+            opacity: 0;
+            transform: translateX(-60px);
+            transition: all 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .reveal-right {
+            opacity: 0;
+            transform: translateX(60px);
+            transition: all 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .reveal-up.active, .reveal-left.active, .reveal-right.active {
+            opacity: 1;
+            transform: translate(0);
+        }
+
+        .delay-1 { transition-delay: 0.2s; }
+        .delay-2 { transition-delay: 0.4s; }
+        .delay-3 { transition-delay: 0.6s; }
+
+        @media (max-width: 1024px) {
+            .contact-main-niddo { padding: 80px 0; }
+            .section-title-niddo { font-size: 2.5rem; }
+        }
+    </style>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const reveals = document.querySelectorAll(".reveal-up, .reveal-left, .reveal-right");
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) entry.target.classList.add("active");
+                });
+            }, { threshold: 0.1 });
+
+            reveals.forEach(el => observer.observe(el));
+
+            // Form Submission Logic
+            const form = document.getElementById("contact-form-niddo");
+            const formWrap = document.querySelector(".contact-form-wrap");
+
+            // Create Success Message Element
+            const successMsg = document.createElement("div");
+            successMsg.className = "success-message-niddo";
+            successMsg.innerHTML = `
+                <div class="success-content text-center p-12 bg-dark rounded-[40px] border border-lime/30">
+                    <div class="success-icon mb-8">
+                        <i class="fas fa-check-circle text-6xl text-lime"></i>
+                    </div>
+                    <h2 class="text-3xl font-bold text-white mb-4">Message Sent!</h2>
+                    <p class="text-white/60 mb-8">Thank you for reaching out. Our architectural team will review your message and get back to you within 24 hours.</p>
+                    <button class="return-btn-niddo text-dark bg-lime px-8 py-3 rounded-full font-bold uppercase text-xs tracking-widest">Send Another</button>
+                </div>
+            `;
+            successMsg.style.display = "none";
+            formWrap.appendChild(successMsg);
+
+            form.addEventListener("submit", (e) => {
+                e.preventDefault();
+
+                // Simple GSAP Animation for Submission
+                gsap.to(form, {
+                    opacity: 0,
+                    y: -20,
+                    duration: 0.6,
+                    ease: "power2.in",
+                    onComplete: () => {
+                        form.style.display = "none";
+                        successMsg.style.display = "block";
+                        gsap.fromTo(successMsg, 
+                            { opacity: 0, scale: 0.9, y: 20 },
+                            { opacity: 1, scale: 1, y: 0, duration: 0.8, ease: "back.out(1.7)" }
+                        );
+                    }
+                });
+            });
+
+            // Return to Form
+            successMsg.querySelector(".return-btn-niddo").addEventListener("click", () => {
+                gsap.to(successMsg, {
+                    opacity: 0,
+                    scale: 0.9,
+                    duration: 0.4,
+                    onComplete: () => {
+                        successMsg.style.display = "none";
+                        form.style.display = "block";
+                        form.reset();
+                        gsap.to(form, { opacity: 1, y: 0, duration: 0.6 });
+                    }
+                });
+            });
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

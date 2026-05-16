@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | Niddo Architecture</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.19/bundled/lenis.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body class="bg-white">
+
+    <div class="noise"></div>
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Dynamic Header -->
+    <div id="header-placeholder"></div>
+
+    <!-- Services Hero Section -->
+    <section class="services-hero-niddo">
+        <div class="services-hero-box">
+
+            <div class="services-hero-bg"></div>
+            <div class="services-hero-overlay"></div>
+            <div class="services-hero-frame"></div>
+
+            <div class="services-hero-content">
+                <h1 class="reveal-up text-white">Our Services</h1>
+
+                <div class="services-breadcrumb reveal-up delay-1">
+                    <a href="index.html">Home</a>
+                    <span></span>
+                    <p>Services</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Services Detailed (Premium Niddo Layout) -->
+    <section class="services-list-niddo py-24">
+        <div class="container-niddo">
+
+            <!-- Architecture Service -->
+            <div class="service-item-niddo mb-40">
+                <div class="service-row-niddo grid lg:grid-cols-2 gap-20 items-center">
+                    <div class="service-content-niddo reveal-left">
+                        <div class="service-number-niddo">01</div>
+                        <h2 class="service-title-niddo">Architectural <br> Masterplanning</h2>
+                        <p class="service-desc-niddo">
+                            At Niddo, we redefine the relationship between form and function. Our architectural
+                            approach balances structural purity with organic spatial logic, creating sanctuaries
+                            that resonate with their environment.
+                        </p>
+                        <ul class="service-points-niddo">
+                            <li><i class="fas fa-check"></i> Sustainable Concept Design</li>
+                            <li><i class="fas fa-check"></i> Structural & Civil Engineering</li>
+                            <li><i class="fas fa-check"></i> Site Analysis & Masterplanning</li>
+                        </ul>
+                    </div>
+                    <div class="service-image-niddo reveal-right">
+                        <div class="service-img-frame">
+                            <img src="https://i.pinimg.com/1200x/fe/0d/d2/fe0dd2de527114a7be7b2cfb7cc47214.jpg"
+                                alt="Architecture">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interior Service -->
+            <div class="service-item-niddo mb-40">
+                <div class="service-row-niddo grid lg:grid-cols-2 gap-20 items-center">
+                    <div class="service-image-niddo reveal-left lg:order-1 order-2">
+                        <div class="service-img-frame alt">
+                            <img src="https://i.pinimg.com/1200x/60/51/23/6051231332a96e382c1f2b3a0b0a966a.jpg"
+                                alt="Interior">
+                        </div>
+                    </div>
+                    <div class="service-content-niddo reveal-right lg:order-2 order-1">
+                        <div class="service-number-niddo">02</div>
+                        <h2 class="service-title-niddo">Interior <br> Atelier Design</h2>
+                        <p class="service-desc-niddo">
+                            We curate interior experiences that transcend trends. By blending artisanal materials
+                            with bespoke lighting, we create intimate atmospheres that reflect the unique
+                            narrative of those who inhabit them.
+                        </p>
+                        <ul class="service-points-niddo">
+                            <li><i class="fas fa-check"></i> Bespoke Furniture Curation</li>
+                            <li><i class="fas fa-check"></i> Material & Texture Palette</li>
+                            <li><i class="fas fa-check"></i> Lighting & Acoustic Engineering</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3D Visualization Service -->
+            <div class="service-item-niddo mb-40">
+                <div class="service-row-niddo grid lg:grid-cols-2 gap-20 items-center">
+                    <div class="service-content-niddo reveal-left">
+                        <div class="service-number-niddo">03</div>
+                        <h2 class="service-title-niddo">Cinematic <br> 3D Visualization</h2>
+                        <p class="service-desc-niddo">
+                            Experience the future of your project before the first stone is laid. Our
+                            ultra-realistic rendering and virtual reality walkthroughs provide an
+                            immersive emotional connection to your architectural vision.
+                        </p>
+                        <ul class="service-points-niddo">
+                            <li><i class="fas fa-check"></i> Photorealistic Still Renders</li>
+                            <li><i class="fas fa-check"></i> Immersive VR Walkthroughs</li>
+                            <li><i class="fas fa-check"></i> Cinematic Architectural Film</li>
+                        </ul>
+                    </div>
+                    <div class="service-image-niddo reveal-right">
+                        <div class="service-img-frame">
+                            <img src="https://i.pinimg.com/1200x/2b/dd/42/2bdd42b5612da6063c72da1a5212fee4.jpg"
+                                alt="3D Viz">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Landscape Service -->
+            <div class="service-item-niddo mb-40">
+                <div class="service-row-niddo grid lg:grid-cols-2 gap-20 items-center">
+                    <div class="service-image-niddo reveal-left lg:order-1 order-2">
+                        <div class="service-img-frame alt">
+                            <img src="https://i.pinimg.com/1200x/c0/f2/a4/c0f2a4656682421d8d860092cdfe5cc6.jpg"
+                                alt="Landscape">
+                        </div>
+                    </div>
+                    <div class="service-content-niddo reveal-right lg:order-2 order-1">
+                        <div class="service-number-niddo">04</div>
+                        <h2 class="service-title-niddo">Landscape <br> Architectural Design</h2>
+                        <p class="service-desc-niddo">
+                            We extend architectural excellence to the outdoors. Our landscape designs
+                            harmonize natural ecosystems with structural aesthetics, creating external
+                            spaces that serve as fluid extensions of your home.
+                        </p>
+                        <ul class="service-points-niddo">
+                            <li><i class="fas fa-check"></i> Bespoke Garden Planning</li>
+                            <li><i class="fas fa-check"></i> Pool & Water Feature Design</li>
+                            <li><i class="fas fa-check"></i> Sustainable External Lighting</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Smart Home Technology -->
+            <div class="service-item-niddo">
+                <div class="service-row-niddo grid lg:grid-cols-2 gap-20 items-center">
+                    <div class="service-content-niddo reveal-left">
+                        <div class="service-number-niddo">05</div>
+                        <h2 class="service-title-niddo">Integrated <br> Smart Home Living</h2>
+                        <p class="service-desc-niddo">
+                            Future-proof your sanctuary with seamless technology. We integrate high-end
+                            automation systems that respond to your presence, optimizing comfort,
+                            security, and energy efficiency with invisible intelligence.
+                        </p>
+                        <ul class="service-points-niddo">
+                            <li><i class="fas fa-check"></i> Intuitive Home Automation</li>
+                            <li><i class="fas fa-check"></i> Bio-Metric Security Systems</li>
+                            <li><i class="fas fa-check"></i> Advanced Climate Control</li>
+                        </ul>
+                    </div>
+                    <div class="service-image-niddo reveal-right">
+                        <div class="service-img-frame">
+                            <img src="https://i.pinimg.com/736x/03/a5/d9/03a5d901a9e023b85bae1aa00b91835f.jpg"
+                                alt="Smart Home">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Our Process Section -->
+    <section class="process-section-niddo py-32 bg-[#151515] text-white overflow-hidden">
+        <div class="container-niddo">
+            <div class="text-center mb-24">
+                <span class="process-tag reveal-up">The Niddo Way</span>
+                <h2 class="process-title reveal-up delay-1">How We Build Vision Into Reality</h2>
+            </div>
+
+            <div class="process-grid grid md:grid-cols-4 gap-12">
+                <!-- Step 1 -->
+                <div class="process-step reveal-up">
+                    <div class="step-icon">
+                        <i class="fas fa-search-location"></i>
+                    </div>
+                    <h3>01. Discovery</h3>
+                    <p>Understanding your lifestyle, aspirations, and the site's unique characteristics.</p>
+                </div>
+                <!-- Step 2 -->
+                <div class="process-step reveal-up delay-1">
+                    <div class="step-icon">
+                        <i class="fas fa-pencil-ruler"></i>
+                    </div>
+                    <h3>02. Ideation</h3>
+                    <p>Conceptualizing architectural blueprints and material palettes for your approval.</p>
+                </div>
+                <!-- Step 3 -->
+                <div class="process-step reveal-up delay-2">
+                    <div class="step-icon">
+                        <i class="fas fa-cube"></i>
+                    </div>
+                    <h3>03. Refinement</h3>
+                    <p>Developing photorealistic renders and technical drawings for precision execution.</p>
+                </div>
+                <!-- Step 4 -->
+                <div class="process-step reveal-up delay-3">
+                    <div class="step-icon">
+                        <i class="fas fa-hammer"></i>
+                    </div>
+                    <h3>04. Realization</h3>
+                    <p>Expert project management ensuring every detail is built to the highest standard.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="services-cta py-32">
+        <div class="container-niddo text-center">
+            <div class="cta-card-niddo reveal-up">
+                <h2>Ready To Elevate Your Lifestyle?</h2>
+                <p>Let's collaborate to build something truly exceptional.</p>
+                <a href="contact.html" class="cta-btn-niddo">
+                    <span>Start Your Project</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <style>
+        :root {
+            --niddo-dark: #151515;
+            --niddo-lime: #e4ed64;
+            --niddo-accent: #025466;
+            --niddo-bg: #f2f3ee;
+        }
+
+        .container-niddo {
+            width: min(1280px, 92%);
+            margin: auto;
+        }
+
+        /* Services Hero */
+        .services-hero-niddo {
+            background: #ffffff;
+            padding: 10px 20px 20px;
+        }
+
+        .services-hero-box {
+            position: relative;
+            min-height: 520px;
+            border-radius: 32px;
+            overflow: hidden;
+            background: #f2f3ee;
+            margin-top: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .services-hero-bg {
+            position: absolute;
+            inset: 0;
+            background-image: url("https://i.pinimg.com/1200x/60/70/ec/6070eca1988071d867aa84024e615bde.jpg");
+            background-size: cover;
+            background-position: center;
+            transform: scale(1.08);
+            animation: aboutHeroZoom 1.8s cubic-bezier(.22, 1, .36, 1) forwards;
+        }
+
+        @keyframes aboutHeroZoom {
+            to {
+                transform: scale(1);
+            }
+        }
+
+        .services-hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.1));
+        }
+
+        .services-hero-frame {
+            position: absolute;
+            inset: 18px;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 24px;
+            z-index: 2;
+        }
+
+        .services-hero-content {
+            position: relative;
+            z-index: 3;
+            text-align: center;
+            color: white;
+        }
+
+        .services-hero-content h1 {
+            font-size: clamp(3.5rem, 8vw, 6.5rem);
+            font-weight: 700;
+            font-family: Inter, sans-serif;
+            margin-bottom: 20px;
+            letter-spacing: -0.04em;
+            line-height: 1;
+        }
+
+        .services-breadcrumb {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .services-breadcrumb a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+
+        .services-breadcrumb span {
+            width: 4px;
+            height: 4px;
+            background: var(--niddo-lime);
+            border-radius: 50%;
+        }
+
+        .services-breadcrumb p {
+            color: var(--niddo-lime);
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+
+        /* Detailed Services - Luuluu Hover Effects & Swalaha Animations */
+        .service-item-niddo {
+            transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .service-number-niddo {
+            font-size: 80px;
+            font-weight: 800;
+            color: rgba(0, 0, 0, 0.04);
+            font-family: Inter, sans-serif;
+            line-height: 1;
+            margin-bottom: -15px;
+            margin-left: -5px;
+            transition: all 0.6s ease;
+        }
+
+        .service-item-niddo:hover .service-number-niddo {
+            color: var(--niddo-lime);
+            opacity: 0.3;
+            transform: translateX(10px);
+        }
+
+        .service-title-niddo {
+            font-size: 48px;
+            font-weight: 700;
+            color: var(--niddo-dark);
+            font-family: Inter, sans-serif;
+            line-height: 1.1;
+            margin-bottom: 24px;
+            letter-spacing: -0.02em;
+            transition: color 0.4s ease;
+        }
+
+        .service-item-niddo:hover .service-title-niddo {
+            color: var(--niddo-accent);
+        }
+
+        .service-desc-niddo {
+            font-size: 17px;
+            line-height: 1.7;
+            color: rgba(33, 33, 33, 0.65);
+            margin-bottom: 30px;
+            max-width: 500px;
+        }
+
+        .service-points-niddo {
+            list-style: none;
+            padding: 0;
+            display: grid;
+            gap: 12px;
+        }
+
+        .service-points-niddo li {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 14px;
+            font-weight: 700;
+            color: var(--niddo-dark);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            transition: transform 0.3s ease;
+        }
+
+        .service-item-niddo:hover .service-points-niddo li {
+            transform: translateX(5px);
+        }
+
+        .service-points-niddo li i {
+            color: var(--niddo-accent);
+            font-size: 12px;
+            transition: transform 0.3s ease;
+        }
+
+        .service-item-niddo:hover .service-points-niddo li i {
+            transform: rotate(360deg);
+            color: var(--niddo-lime);
+        }
+
+        .service-img-frame {
+            border-radius: 40px;
+            overflow: hidden;
+            aspect-ratio: 4/3;
+            box-shadow: 0 40px 100px rgba(0, 0, 0, 0.1);
+            clip-path: polygon(0 0, 100% 0, 100% 85%, 85% 100%, 0 100%);
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .service-img-frame.alt {
+            clip-path: polygon(15% 0%, 100% 0%, 100% 100%, 0% 100%, 0% 15%);
+        }
+
+        .service-item-niddo:hover .service-img-frame {
+            transform: translateY(-15px) scale(1.02);
+            box-shadow: 0 60px 120px rgba(2, 84, 102, 0.15);
+        }
+
+        .service-img-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 1.5s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .service-item-niddo:hover .service-img-frame img {
+            transform: scale(1.15) rotate(2deg);
+        }
+
+        /* Process Section */
+        .process-tag {
+            font-size: 12px;
+            font-weight: 800;
+            color: var(--niddo-lime);
+            text-transform: uppercase;
+            letter-spacing: 0.3em;
+            display: block;
+            margin-bottom: 20px;
+        }
+
+        .process-title {
+            font-size: clamp(2.2rem, 4vw, 3.5rem);
+            font-weight: 600;
+            letter-spacing: -0.03em;
+            line-height: 1.1;
+            color: rgba(255, 255, 255, 0.95);
+        }
+
+        .process-step {
+            text-align: center;
+        }
+
+        .step-icon {
+            width: 72px;
+            height: 72px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            display: grid;
+            place-items: center;
+            font-size: 24px;
+            color: var(--niddo-lime);
+            margin: 0 auto 24px;
+            transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .process-step:hover .step-icon {
+            background: var(--niddo-lime);
+            color: var(--niddo-dark);
+            transform: translateY(-10px) rotate(15deg);
+        }
+
+        .process-step h3 {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: #ffffff;
+        }
+
+        .process-step p {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.65);
+            line-height: 1.6;
+        }
+
+        /* CTA Card */
+        .cta-card-niddo {
+            background: var(--niddo-accent);
+            padding: 80px;
+            border-radius: 40px;
+            color: white;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.6s ease;
+        }
+
+        .cta-card-niddo:hover {
+            transform: scale(1.02);
+            box-shadow: 0 40px 100px rgba(0, 0, 0, 0.2);
+        }
+
+        .cta-card-niddo h2 {
+            font-size: 48px;
+            font-weight: 700;
+            margin-bottom: 15px;
+            letter-spacing: -0.02em;
+        }
+
+        .cta-card-niddo p {
+            font-size: 18px;
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 40px;
+        }
+
+        .cta-btn-niddo {
+            display: inline-flex;
+            align-items: center;
+            gap: 15px;
+            background: var(--niddo-lime);
+            color: var(--niddo-dark);
+            padding: 18px 36px;
+            border-radius: 100px;
+            text-decoration: none;
+            font-weight: 800;
+            text-transform: uppercase;
+            font-size: 13px;
+            letter-spacing: 0.1em;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .cta-btn-niddo:hover {
+            background: white;
+            transform: translateY(-8px) scale(1.05);
+        }
+
+        /* Reveal Animations (Swalaha Style) */
+        .reveal-up,
+        .reveal-left,
+        .reveal-right {
+            opacity: 0;
+            transition: all 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .reveal-up {
+            transform: translateY(60px);
+        }
+
+        .reveal-left {
+            transform: translateX(-60px);
+        }
+
+        .reveal-right {
+            transform: translateX(60px);
+        }
+
+        .reveal-up.active,
+        .reveal-left.active,
+        .reveal-right.active {
+            opacity: 1;
+            transform: translate(0);
+        }
+
+        .delay-1 {
+            transition-delay: 0.15s;
+        }
+
+        .delay-2 {
+            transition-delay: 0.3s;
+        }
+
+        .delay-3 {
+            transition-delay: 0.45s;
+        }
+
+        @media (max-width: 991px) {
+            .service-title-niddo {
+                font-size: 36px;
+            }
+
+            .cta-card-niddo {
+                padding: 40px;
+            }
+
+            .cta-card-niddo h2 {
+                font-size: 32px;
+            }
+        }
+    </style>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const reveals = document.querySelectorAll(".reveal-up, .reveal-left, .reveal-right");
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) entry.target.classList.add("active");
+                });
+            }, { threshold: 0.1 });
+
+            reveals.forEach(el => observer.observe(el));
+        });
+    </script>
+
+    <!-- Dynamic Footer -->
+    <div id="footer-placeholder"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Niddo Architecture</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.19/bundled/lenis.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-white">
+
+    <div class="noise"></div>
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Dynamic Header -->
+    <div id="header-placeholder"></div>
+
+    <!-- Portfolio Hero Section -->
+    <section class="portfolio-hero-niddo">
+        <div class="portfolio-hero-box">
+
+            <div class="portfolio-hero-bg"></div>
+            <div class="portfolio-hero-overlay"></div>
+            <div class="portfolio-hero-frame"></div>
+
+            <div class="portfolio-hero-content">
+                <h1 class="reveal-up">Selected Works</h1>
+
+                <div class="portfolio-breadcrumb reveal-up delay-1">
+                    <a href="index.html">Home</a>
+                    <span></span>
+                    <p>Portfolio</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Portfolio Filter & Grid Section -->
+    <section class="portfolio-main-niddo py-24">
+        <div class="container-niddo">
+            
+            <!-- Filter Categories -->
+            <div class="portfolio-filters-niddo mb-20 reveal-up">
+                <button class="filter-btn-niddo active" data-filter="all">All Projects</button>
+                <button class="filter-btn-niddo" data-filter="residential">Residential</button>
+                <button class="filter-btn-niddo" data-filter="commercial">Commercial</button>
+                <button class="filter-btn-niddo" data-filter="interior">Interior</button>
+                <button class="filter-btn-niddo" data-filter="landscape">Landscape</button>
+            </div>
+
+            <!-- Portfolio Grid (Denser 3-Column Layout) -->
+            <div class="portfolio-grid-niddo grid md:grid-cols-3 gap-8">
+                
+                <!-- Project 1: Beveled (AXIS) -->
+                <div class="portfolio-card-niddo reveal-up residential style-axis">
+                    <div class="portfolio-img-wrap">
+                        <img src="https://i.pinimg.com/1200x/04/b6/02/04b6024cfecb6e970b89b4ddb0d2abf9.jpg" alt="Project 1">
+                        <div class="portfolio-overlay-niddo">
+                            <div class="overlay-content-niddo">
+                                <span class="project-cat">Residential</span>
+                                <h3 class="project-title">Glass Pavilion</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Pentagon (AXIS) -->
+                <div class="portfolio-card-niddo reveal-up delay-1 commercial style-axis">
+                    <div class="portfolio-img-wrap">
+                        <img src="https://i.pinimg.com/1200x/fe/0d/d2/fe0dd2de527114a7be7b2cfb7cc47214.jpg" alt="Project 2">
+                        <div class="portfolio-overlay-niddo">
+                            <div class="overlay-content-niddo">
+                                <span class="project-cat">Commercial</span>
+                                <h3 class="project-title">Urban Hub</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Octagon (GARDEN) -->
+                <div class="portfolio-card-niddo reveal-up delay-2 interior style-garden">
+                    <div class="portfolio-img-wrap">
+                        <img src="https://i.pinimg.com/1200x/60/51/23/6051231332a96e382c1f2b3a0b0a966a.jpg" alt="Project 3">
+                        <div class="portfolio-overlay-niddo">
+                            <div class="overlay-content-niddo">
+                                <span class="project-cat">Interior</span>
+                                <h3 class="project-title">Loft Atelier</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4: Octagon (GARDEN - Zen Garden) -->
+                <div class="portfolio-card-niddo reveal-up landscape style-garden">
+                    <div class="portfolio-img-wrap">
+                        <img src="https://i.pinimg.com/1200x/c0/f2/a4/c0f2a4656682421d8d860092cdfe5cc6.jpg" alt="Project 4">
+                        <div class="portfolio-overlay-niddo">
+                            <div class="overlay-content-niddo">
+                                <span class="project-cat">Landscape</span>
+                                <h3 class="project-title">Zen Garden</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5: Pentagon (AXIS - Sky Villa) -->
+                <div class="portfolio-card-niddo reveal-up delay-1 residential style-axis">
+                    <div class="portfolio-img-wrap">
+                        <img src="https://i.pinimg.com/1200x/b2/21/20/b2212047489e28192878ab73c823df37.jpg" alt="Project 5">
+                        <div class="portfolio-overlay-niddo">
+                            <div class="overlay-content-niddo">
+                                <span class="project-cat">Residential</span>
+                                <h3 class="project-title">Sky Villa</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6: Diamond (AXIS) -->
+                <div class="portfolio-card-niddo reveal-up delay-2 commercial style-axis">
+                    <div class="portfolio-img-wrap">
+                        <img src="https://i.pinimg.com/1200x/2d/c2/b4/2dc2b4b938915341ef7d5856a9e91ae9.jpg" alt="Project 6">
+                        <div class="portfolio-overlay-niddo">
+                            <div class="overlay-content-niddo">
+                                <span class="project-cat">Commercial</span>
+                                <h3 class="project-title">Tech Tower</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 7: Octagon (GARDEN) -->
+                <div class="portfolio-card-niddo reveal-up interior style-garden">
+                    <div class="portfolio-img-wrap">
+                        <img src="https://i.pinimg.com/1200x/44/cf/78/44cf78587f90a33fa9f76851ae13df88.jpg" alt="Project 7">
+                        <div class="portfolio-overlay-niddo">
+                            <div class="overlay-content-niddo">
+                                <span class="project-cat">Interior</span>
+                                <h3 class="project-title">Marble Hall</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 8: Pentagon (AXIS - Stone Creek) -->
+                <div class="portfolio-card-niddo reveal-up delay-1 residential style-axis">
+                    <div class="portfolio-img-wrap">
+                        <img src="https://i.pinimg.com/736x/07/6c/99/076c9921b82e3f228902b3c930627522.jpg" alt="Project 8">
+                        <div class="portfolio-overlay-niddo">
+                            <div class="overlay-content-niddo">
+                                <span class="project-cat">Residential</span>
+                                <h3 class="project-title">Stone Creek</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 9: Pentagon (AXIS) -->
+                <div class="portfolio-card-niddo reveal-up delay-2 landscape style-axis">
+                    <div class="portfolio-img-wrap">
+                        <img src="https://i.pinimg.com/1200x/2b/dd/42/2bdd42b5612da6063c72da1a5212fee4.jpg" alt="Project 9">
+                        <div class="portfolio-overlay-niddo">
+                            <div class="overlay-content-niddo">
+                                <span class="project-cat">Landscape</span>
+                                <h3 class="project-title">Oasis Park</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 10: Octagon (GARDEN - Retail Axis) -->
+                <div class="portfolio-card-niddo reveal-up commercial style-garden">
+                    <div class="portfolio-img-wrap">
+                        <img src="https://i.pinimg.com/1200x/66/d0/42/66d042437014e0cd0826a239673e3893.jpg" alt="Project 10">
+                        <div class="portfolio-overlay-niddo">
+                            <div class="overlay-content-niddo">
+                                <span class="project-cat">Commercial</span>
+                                <h3 class="project-title">Retail Axis</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 11: Octagon (GARDEN) -->
+                <div class="portfolio-card-niddo reveal-up delay-1 interior style-garden">
+                    <div class="portfolio-img-wrap">
+                        <img src="https://i.pinimg.com/1200x/60/70/ec/6070eca1988071d867aa84024e615bde.jpg" alt="Project 11">
+                        <div class="portfolio-overlay-niddo">
+                            <div class="overlay-content-niddo">
+                                <span class="project-cat">Interior</span>
+                                <h3 class="project-title">Glow Suite</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 12: Pentagon (AXIS) -->
+                <div class="portfolio-card-niddo reveal-up delay-2 residential style-axis">
+                    <div class="portfolio-img-wrap">
+                        <img src="https://i.pinimg.com/1200x/d4/02/8f/d4028fa0dfeed8cc1d7ec655d6890532.jpg" alt="Project 12">
+                        <div class="portfolio-overlay-niddo">
+                            <div class="overlay-content-niddo">
+                                <span class="project-cat">Residential</span>
+                                <h3 class="project-title">Azure Villa</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 13: Octagon (GARDEN) -->
+                <div class="portfolio-card-niddo reveal-up commercial style-garden">
+                    <div class="portfolio-img-wrap">
+                        <img src="https://i.pinimg.com/1200x/03/a5/d9/03a5d901a9e023b85bae1aa00b91835f.jpg" alt="Project 13">
+                        <div class="portfolio-overlay-niddo">
+                            <div class="overlay-content-niddo">
+                                <span class="project-cat">Commercial</span>
+                                <h3 class="project-title">Iconic Lab</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 14: Octagon (GARDEN) -->
+                <div class="portfolio-card-niddo reveal-up delay-1 landscape style-garden">
+                    <div class="portfolio-img-wrap">
+                        <img src="https://i.pinimg.com/1200x/25/74/b1/2574b10cf7450ebfd6b47e158e8a7af5.jpg" alt="Project 14">
+                        <div class="portfolio-overlay-niddo">
+                            <div class="overlay-content-niddo">
+                                <span class="project-cat">Landscape</span>
+                                <h3 class="project-title">Mist Court</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Dynamic Footer -->
+    <div id="footer-placeholder"></div>
+
+    <style>
+        :root {
+            --niddo-dark: #151515;
+            --niddo-lime: #e4ed64;
+            --niddo-accent: #025466;
+            --niddo-bg: #f2f3ee;
+        }
+
+        .container-niddo {
+            width: min(1280px, 94%);
+            margin: auto;
+        }
+
+        /* Portfolio Hero */
+        .portfolio-hero-niddo {
+            background: #ffffff;
+            padding: 10px 20px 20px;
+        }
+
+        .portfolio-hero-box {
+            position: relative;
+            min-height: 480px;
+            border-radius: 32px;
+            overflow: hidden;
+            background: #f2f3ee;
+            margin-top: 10px;
+            clip-path: polygon(0 0, 100% 0, 100% calc(100% - 60px), calc(100% - 80px) 100%, 0 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .portfolio-hero-bg {
+            position: absolute;
+            inset: 0;
+            background-image: url("https://i.pinimg.com/1200x/b2/21/20/b2212047489e28192878ab73c823df37.jpg");
+            background-size: cover;
+            background-position: center;
+            transform: scale(1.08);
+            animation: heroZoom 1.8s cubic-bezier(.16, 1, .3, 1) forwards;
+        }
+
+        @keyframes heroZoom {
+            to { transform: scale(1); }
+        }
+
+        .portfolio-hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.1));
+        }
+
+        .portfolio-hero-frame {
+            position: absolute;
+            inset: 18px;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 24px;
+            z-index: 2;
+        }
+
+        .portfolio-hero-content {
+            position: relative;
+            z-index: 3;
+            text-align: center;
+            color: white;
+        }
+
+        .portfolio-hero-content h1 {
+            font-size: clamp(3rem, 7vw, 5.5rem);
+            font-weight: 700;
+            font-family: Inter, sans-serif;
+            margin-bottom: 20px;
+            letter-spacing: -0.04em;
+            line-height: 1;
+        }
+
+        .portfolio-breadcrumb {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .portfolio-breadcrumb a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 13px;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+
+        .portfolio-breadcrumb span {
+            width: 4px;
+            height: 4px;
+            background: var(--niddo-lime);
+            border-radius: 50%;
+        }
+
+        .portfolio-breadcrumb p {
+            color: var(--niddo-lime);
+            font-weight: 600;
+            font-size: 13px;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+
+        /* Portfolio Main Grid */
+        .portfolio-filters-niddo {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn-niddo {
+            padding: 10px 20px;
+            border-radius: 100px;
+            background: transparent;
+            color: var(--niddo-dark);
+            font-weight: 700;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            border: 1px solid rgba(0, 0, 0, 0.08);
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .filter-btn-niddo.active, .filter-btn-niddo:hover {
+            background: var(--niddo-dark);
+            color: white;
+            border-color: var(--niddo-dark);
+        }
+
+        /* Geometric Shapes & Base Card */
+        .portfolio-card-niddo {
+            position: relative;
+            cursor: pointer;
+            transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .portfolio-img-wrap {
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 30px 70px rgba(0, 0, 0, 0.06);
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+            transform-style: preserve-3d;
+        }
+
+        /* Shape Library Removed - Switched to Standard Square with Radius */
+        /* GLOBAL IMAGE GAP / FLOAT FIX */
+        .portfolio-card-niddo {
+            transform: none !important;
+        }
+
+        .portfolio-img-wrap {
+            line-height: 0;
+            display: block;
+            overflow: hidden;
+            border-radius: 20px;
+            aspect-ratio: 1/1;
+            border: 2px solid var(--niddo-dark);
+        }
+
+        .portfolio-img-wrap img {
+            display: block !important;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transform: none !important;
+            margin: 0 !important;
+            vertical-align: top;
+            transition: transform 1.2s cubic-bezier(0.16, 1, 0.3, 1) !important;
+        }
+
+        /* stop reveal animation from pushing image/card upward */
+        .portfolio-grid-niddo .reveal-up {
+            transform: none !important;
+            opacity: 1 !important;
+            filter: none !important;
+        }
+
+        /* keep hover only zoom */
+        .portfolio-card-niddo:hover .portfolio-img-wrap img {
+            transform: scale(1.04) !important;
+        }
+
+        /* Common Overlay */
+        .portfolio-overlay-niddo {
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle, rgba(2, 84, 102, 0.85) 0%, rgba(21, 21, 21, 0.9) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 30px;
+            opacity: 0;
+            transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+            z-index: 5;
+        }
+
+        .portfolio-card-niddo:hover .portfolio-overlay-niddo {
+            opacity: 1;
+        }
+
+        .project-cat {
+            display: block;
+            font-size: 10px;
+            font-weight: 800;
+            color: var(--niddo-lime);
+            text-transform: uppercase;
+            letter-spacing: 0.3em;
+            margin-bottom: 8px;
+            transform: scale(0.8);
+            transition: transform 0.6s ease;
+        }
+
+        .project-title {
+            font-size: 24px;
+            font-weight: 700;
+            color: white;
+            line-height: 1.2;
+            transform: translateY(10px);
+            transition: transform 0.6s ease;
+        }
+
+        .portfolio-card-niddo:hover .project-cat { transform: scale(1); }
+        .portfolio-card-niddo:hover .project-title { transform: translateY(0); }
+
+        /* Mobile Adjustments */
+        @media (max-width: 991px) {
+            .portfolio-grid-niddo { grid-template-columns: repeat(2, 1fr); }
+        }
+        @media (max-width: 640px) {
+            .portfolio-grid-niddo { grid-template-columns: 1fr; }
+        }
+    </style>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            // Filter Logic with GSAP
+            const filterBtns = document.querySelectorAll(".filter-btn-niddo");
+            const projects = document.querySelectorAll(".portfolio-card-niddo");
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener("click", () => {
+                    filterBtns.forEach(b => b.classList.remove("active"));
+                    btn.classList.add("active");
+
+                    const filter = btn.getAttribute("data-filter");
+
+                    gsap.to(projects, {
+                        opacity: 0,
+                        scale: 0.95,
+                        duration: 0.4,
+                        onComplete: () => {
+                            projects.forEach(card => {
+                                if (filter === "all" || card.classList.contains(filter)) {
+                                    card.style.display = "block";
+                                } else {
+                                    card.style.display = "none";
+                                }
+                            });
+                            gsap.fromTo(projects, 
+                                { opacity: 0, scale: 0.95 },
+                                { opacity: 1, scale: 1, duration: 0.6, stagger: 0.05, ease: "power2.out" }
+                            );
+                        }
+                    });
+                });
+            });
+
+            // Reveal on Scroll
+            const reveals = document.querySelectorAll(".reveal-up");
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) entry.target.classList.add("active");
+                });
+            }, { threshold: 0.1 });
+            reveals.forEach(el => observer.observe(el));
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
